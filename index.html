@@ -109,8 +109,36 @@ main:has(.adm){max-width:1320px}
 @media(max-width:700px){.adm{grid-template-columns:108px minmax(0,1fr);gap:10px;font-size:1rem}.adm aside .btn{font-size:.85rem;padding:14px 8px;text-align:center;overflow-wrap:anywhere}.adm .card{padding:14px}.adm .row{grid-template-columns:24px minmax(0,1fr)}}
 .pusat{max-width:420px;margin:0 auto}.pusat .card{border-width:3px}
 .galeri{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr))}
+.poin{text-align:left;padding-left:20px;margin:8px 0}.poin li{margin-bottom:8px}.poin li::marker{color:var(--or)}.daftar{max-width:700px;margin:auto}
+.terlaksana{color:var(--or);font-weight:600}
+.hari{border:2px solid var(--or);border-radius:8px;overflow:hidden;margin-bottom:20px;background:var(--card)}
+.hari header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;background:var(--or);color:#081633;padding:10px 16px}.hari header h3{margin:0;color:#081633}
+.timhari{display:flex;flex-wrap:wrap;gap:8px;margin:12px 16px}.timhari span{border:1px solid var(--or);border-radius:99px;padding:2px 12px;font-size:.85rem}
+.main{display:flex;gap:16px;align-items:center;padding:12px 16px;border-top:1px solid #d4af3755}.main>strong{font-size:1.5rem;color:var(--or);min-width:70px}.main>div{flex:1}
+.laga-kartu{margin:14px;border:1px solid var(--or);border-radius:8px;padding:10px 14px;text-align:center}.laga-kartu p{margin:0;font-size:.85rem}.laga-kartu p b{color:var(--or);font-size:1.1rem}
+.adu{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center}.adu h4{margin:8px 0;overflow-wrap:anywhere}
+.papan{display:flex;flex-direction:column;min-width:76px}.papan strong{font-size:1.9rem;line-height:1.1;color:var(--or)}
+.laga-kartu{max-width:720px;margin:18px auto;border:0;padding:0 8px}
+.papan{background:#1b1c21;border:4px solid #b9bec9;border-radius:18px;overflow:hidden;margin-top:8px;color:#fff;text-align:center;box-shadow:0 10px 24px #0008}
+.tim-atas{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch}.tim-atas>span{display:grid;place-items:center;padding:0 10px;font-size:clamp(1.2rem,5vw,2.2rem);font-weight:800;font-style:italic}
+.tim-atas>div{display:flex;align-items:center;justify-content:center;gap:8px;padding:10px;min-width:0}.biru{background:linear-gradient(105deg,#0a2a78 80%,#1747c4 80%)}.merah{background:linear-gradient(105deg,#d01124 20%,#6e0b17 20%)}
+.tim-atas h4{margin:0;font-style:italic;text-transform:uppercase;font-size:clamp(.85rem,3.5vw,1.4rem);overflow-wrap:anywhere;min-width:0}
+.tim-atas i{font-style:normal;flex:none;width:clamp(30px,9vw,54px);aspect-ratio:5/6;display:grid;place-items:center;font-size:clamp(1rem,5vw,1.8rem);background:#ffffff30;clip-path:polygon(50% 0,100% 14%,100% 65%,50% 100%,0 65%,0 14%)}
+.layar{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;padding:10px}
+.layar>b{font-style:italic;font-size:clamp(.8rem,3.5vw,1.5rem);border-block:2px solid #b9bec9;padding:8px 6px;white-space:nowrap}
+.kotak{background:#050608;border-radius:10px;padding:10px;display:flex;justify-content:center;gap:4px}.kotak svg{height:clamp(44px,12vw,84px);fill:#fff;transform:skewX(-6deg);filter:drop-shadow(0 0 5px #fff9)}
+.hari{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding-bottom:8px;align-items:start}.hari>header{grid-column:1/-1}
+.hari .laga-kartu{container-type:inline-size;width:100%;max-width:none;min-width:0;margin:0;padding:0 6px}
+.laga-kartu p{font-size:clamp(.65rem,3.6cqw,.8rem);line-height:1.4}.laga-kartu p b{font-size:1.15em}
+.papan{border-width:2px;border-radius:10px;margin-top:4px}
+.tim-atas>div{gap:2cqw;padding:2cqw}.tim-atas>span{font-size:6cqw;padding:0 1.5cqw}.tim-atas h4{font-size:clamp(.6rem,4.6cqw,1rem);line-height:1.2}
+.tim-atas i{width:9cqw;font-size:5cqw}
+.layar{gap:2cqw;padding:2cqw}.layar>b{font-size:clamp(.55rem,4cqw,.95rem);border-block-width:1px;padding:1.5cqw}
+.kotak{padding:2cqw;gap:1cqw;border-radius:6px}.kotak svg{height:11cqw;filter:drop-shadow(0 0 3px #fff9)}
+.timgrup{padding-left:22px;margin:0}.timgrup li{padding:6px 0;border-bottom:1px solid #d4af3755}.timgrup li::marker{color:var(--or);font-weight:600}
+.hr{margin-bottom:12px}.hr:hover{transform:none}.hr summary{font-size:1.05rem;color:var(--or)}.baris-j{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 0;border-top:1px solid #d4af3755}.baris-j>div{flex:1;min-width:150px}.baris-j .btn{margin:0;padding:6px 14px}
 </style></head><body>
-<nav><a href="#osis">Dashboard Utama</a><a href="#lomba">Informasi Lomba</a><a href="#jadwal">Jadwal dan bagan</a><a href="#profil">Profil dan proker</a><a href="#ketentuan">Ketentuan</a><a href="#cek">Cek pendaftaran</a><a href="#admin">Login Admin</a></nav>
+<nav><a href="#osis">Dashboard Utama</a><a href="#profil">Profil</a><a href="#lomba">Informasi Lomba</a><a href="#jadwal">Jadwal dan bagan</a><a href="#ketentuan">Ketentuan</a><a href="#cek">Cek pendaftaran</a><a href="#admin">Login Admin</a></nav>
 <main id="app">Memuat…</main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
@@ -121,11 +149,23 @@ const e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const url=u=>{u=String(u||'').trim();if(/^https?:\/\//i.test(u))return u;return /^[\w-]+(\.[\w-]+)+([\/?#]\S*)?$/.test(u)?'https://'+u:''};
 const link=(u,t,c='')=>url(u)?`<a class="btn ${c}" href="${e(url(u))}" target="_blank" rel="noopener">${t}</a>`:'';
 const img=u=>/^https:\/\//.test(u||'')?`<img src="${e(u)}" alt="">`:'';
-const F={pengurus:['nama','jabatan','sie','kelas','tugas','foto','urutan'],proker:['nama','sie','deskripsi','penanggung_jawab','jadwal','status','foto'],
-lomba:['nama','kategori','tingkat','penyelenggara','deskripsi','tanggal','batas','poster','daftar_internal','link_daftar','link_panduan','link_maps','link_wa','link_grup','link_drive','link_hasil'],pengumuman:['judul','isi','tanggal'],sie:['nama','urutan','deskripsi','foto'],peserta:['nama','status_daftar'],pertandingan:['cabang','babak','tanggal','jam','tempat','tim_a','tim_b','skor'],grup:['cabang','nama','tim']};
+const F={pengurus:['nama','jabatan','sie','kelas','tugas','foto','urutan'],proker:['nama','sie','deskripsi','status','jadwal','foto'],
+lomba:['nama','kategori','tingkat','penyelenggara','deskripsi','tanggal','batas','poster','daftar_internal','link_daftar','link_panduan','link_maps','link_wa','link_grup','link_drive','link_hasil'],pengumuman:['judul','isi','tanggal'],sie:['nama','urutan','deskripsi','foto'],peserta:['nama','status_daftar'],pertandingan:['babak','tanggal','jam','tempat','tim_a','tim_b','skor_ht','skor'],grup:['cabang','nama','tim']};
 const O={babak:['Fase grup','Penyisihan','Perempat final','Semifinal','Perebutan juara 3','Final'],status_daftar:['Menunggu verifikasi','Diterima','Ditolak','Perlu perbaikan data'],status:['Direncanakan','Berlangsung','Selesai','Ditunda'],daftar_internal:['ya','tidak']};
 const get=async t=>{const{data,error}=await db.from(t).select('*').order(t=='pengurus'?'urutan':'id');if(error)throw error;return data};
 const urutSie=a=>a.sort((x,y)=>(x.urutan??999)-(y.urutan??999)||String(x.nama).localeCompare(String(y.nama),'id',{numeric:true}));
+const hari=v=>v?new Date(v+'T00:00').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'Tanggal menyusul';
+const perHari=a=>[...new Set(a.map(x=>x.tanggal||''))].sort((x,y)=>(x||'9999').localeCompare(y||'9999')).map(t=>[t,a.filter(x=>(x.tanggal||'')==t).sort((x,y)=>String(x.jam||'99').localeCompare(String(y.jam||'99')))]);
+// angka digital 7 segmen; urutan segmen: atas, kanan atas, kanan bawah, bawah, kiri bawah, kiri atas, tengah
+const SEG=['1111110','0110000','1101101','1111001','0110011','1011011','1011111','1110000','1111111','1111011'];
+const BENTUK=['8,2 32,2 28,8 12,8','34,4 34,32 31,35 28,31 28,10','34,38 34,66 28,60 28,39 31,35','8,68 32,68 28,62 12,62','6,38 9,35 12,39 12,60 6,66','6,4 12,10 12,31 9,35 6,32','9,35 13,32 27,32 31,35 27,38 13,38'];
+const digit=c=>`<svg viewBox="0 0 40 70" aria-hidden="true">${BENTUK.map((p,i)=>(c=='-'?i==6:SEG[c][i]=='1')?`<polygon points="${p}"/>`:'').join('')}</svg>`;
+const kotak=n=>`<div class="kotak" role="img" aria-label="${n??'belum ada skor'}">${String(n??'-').split('').map(digit).join('')}</div>`;
+const babakSkor=(v,judul)=>{const m=/^\s*(\d{1,3})\s*[-:]\s*(\d{1,3})\s*$/.exec(v||'');return`${kotak(m?.[1])}<b>${judul}</b>${kotak(m?.[2])}`};
+const papan=x=>`<div class="papan"><div class="tim-atas"><div class="biru"><i>🏀</i><h4>${e(x.tim_a||'Menunggu')}</h4></div><span>VS</span><div class="merah"><h4>${e(x.tim_b||'Menunggu')}</h4><i>🏀</i></div></div><div class="layar">${babakSkor(x.skor_ht,'HALF TIME')}${babakSkor(x.skor,'FULL TIME')}</div></div>`;
+const jadwalHari=d=>{const H=perHari(d),awal=Math.max(0,H.findIndex(([t])=>!t||t>=today())),pilih=H.some(([t])=>!t||t>=today())?awal:H.length-1;
+const tab=H.length?`<div class="chips" aria-label="Pilih tanggal">${H.map(([t],i)=>`<button type="button" class="chip ${i==pilih?'on':''}" data-hari="${i}" aria-pressed="${i==pilih}">${t?new Date(t+'T00:00').toLocaleDateString('id-ID',{weekday:'short',day:'numeric',month:'short'}):'Menyusul'}</button>`).join('')}</div>`:'';
+return tab+(H.map(([t,m],i)=>`<section class="hari" ${i==pilih?'':'hidden'}><header><h3>${hari(t)}</h3><span>${m.length} pertandingan</span></header>${m.map(x=>`<article class="laga-kartu"><p><b>${e(x.jam||'Jam menyusul')}</b> ${[x.cabang,x.babak,x.tempat].filter(Boolean).map(e).join(', ')}</p>${papan(x)}</article>`).join('')}</section>`).join('')||'<p class="tengah">Jadwal belum diumumkan.</p>')};
 const today=()=>new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Jakarta'});
 const open=l=>!l.batas||l.batas>=today();
 const person=p=>`<div class="card org r${p.urutan<4?p.urutan:4}" data-p="${e([p.nama,p.jabatan,p.sie,p.kelas].join(' ').toLowerCase())}">${img(p.foto)||`<span class="ava">${e((p.nama||'?')[0].toUpperCase())}</span>`}<h3>${e(p.nama)}</h3><b>${e(p.jabatan)}</b><br><small>${e(p.sie)} ${e(p.kelas)}</small>${p.tugas?`<details><summary>Lihat tugas</summary>${e(p.tugas)}</details>`:''}</div>`;
@@ -156,18 +196,15 @@ if(URL_DB.includes('GANTI')||KEY.includes('GANTI'))return app.textContent='Datab
 if(h=='admin')return admin();
 await loadTx();
 if(h=='ketentuan')return ketentuan();
-if(h=='jadwal'){const d=await get('pertandingan'),G=(await db.from('grup').select('*').order('nama')).data||[],C=[...new Set([...G,...d].map(x=>x.cabang))];
- const k=v=>String(v||'').trim().toLowerCase();
- const klasemen=g=>{const T=new Map(String(g.tim||'').split('\n').map(v=>v.trim()).filter(Boolean).map(v=>[k(v),{n:v,m:0,w:0,s:0,l:0,g:0,p:0}]));
-  d.filter(x=>x.babak=='Fase grup'&&k(x.cabang)==k(g.cabang)).forEach(x=>{const a=T.get(k(x.tim_a)),b=T.get(k(x.tim_b)),h=/^\s*(\d+)\s*[-:]\s*(\d+)\s*$/.exec(x.skor||'');if(!a||!b||!h)return;
-   for(const[t1,u,v]of[[a,+h[1],+h[2]],[b,+h[2],+h[1]]]){t1.m++;t1.g+=u-v;if(u>v){t1.w++;t1.p+=3}else if(u==v){t1.s++;t1.p++}else t1.l++}});
-  return`<div class="card klas"><h3>${e(g.nama)}</h3><table><tr><th>Tim</th><th title="Main">Main</th><th>M</th><th>S</th><th>K</th><th title="Selisih">+/-</th><th>Poin</th></tr>${[...T.values()].sort((a,b)=>b.p-a.p||b.g-a.g).map(t1=>`<tr><td>${e(t1.n)}</td><td>${t1.m}</td><td>${t1.w}</td><td>${t1.s}</td><td>${t1.l}</td><td>${t1.g}</td><td><b>${t1.p}</b></td></tr>`).join('')}</table></div>`};
- app.innerHTML=`<h1 class="tengah">Jadwal dan bagan lomba</h1>${C.length?`<select id="q" aria-label="Pilih lomba">${C.map(c=>`<option>${e(c)}</option>`).join('')}</select><div id="r"></div>`:'<p class="tengah">Jadwal belum diumumkan.</p>'}`;
+if(h=='jadwal'){const d=await get('pertandingan'),G=(await db.from('grup').select('*').order('nama')).data||[],C=[...new Set([...G,...d].map(x=>x.cabang))].filter(Boolean);
+ const daftarTim=g=>`<div class="card"><h3>${e(g.nama)}</h3><ol class="timgrup">${String(g.tim||'').split('\n').map(v=>v.trim()).filter(Boolean).map(v=>`<li>${e(v)}</li>`).join('')}</ol></div>`;
+ app.innerHTML=`<h1 class="tengah">Jadwal dan bagan lomba</h1><h2>Jadwal pertandingan</h2>${jadwalHari(d)}${C.length?`<select id="q" aria-label="Pilih lomba">${C.map(c=>`<option>${e(c)}</option>`).join('')}</select><div id="r"></div>`:''}`;
+ app.querySelectorAll('[data-hari]').forEach(b=>b.onclick=()=>{app.querySelectorAll('.hari').forEach((x,i)=>x.hidden=i!=b.dataset.hari);app.querySelectorAll('[data-hari]').forEach(c=>{c.classList.toggle('on',c==b);c.setAttribute('aria-pressed',c==b)})});
  if(!C.length)return;
- const tim=x=>`<div>${e(x.tim_a||'Menunggu')}</div><div>${e(x.tim_b||'Menunggu')}</div>${x.skor?`<b>Skor ${e(x.skor)}</b>`:''}`,kapan=x=>[x.tanggal?new Date(x.tanggal+'T00:00').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long'}):'Tanggal menyusul',x.jam,x.tempat].filter(Boolean).map(e).join(', ');
- const tampil=()=>{const m=d.filter(x=>x.cabang==(q.value||C[0]));
+ const tim=x=>`<div>${e(x.tim_a||'Menunggu')}</div><div>${e(x.tim_b||'Menunggu')}</div>${x.skor_ht?`<small>HT ${e(x.skor_ht)} </small>`:''}${x.skor?`<b>FT ${e(x.skor)}</b>`:''}`,kapan=x=>[x.tanggal?new Date(x.tanggal+'T00:00').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long'}):'Tanggal menyusul',x.jam,x.tempat].filter(Boolean).map(e).join(', ');
+ const tampil=()=>{const m=d.filter(x=>!x.cabang||x.cabang==(q.value||C[0]));
   const gs=G.filter(g=>g.cabang==(q.value||C[0]));
-  r.innerHTML=`${gs.length?`<h2>Bagan grup</h2><div class="grid">${gs.map(klasemen).join('')}</div>`:''}<h2>Babak gugur</h2><div class="bagan">${O.babak.slice(1).filter(b=>m.some(x=>x.babak==b)).map(b=>`<div class="babak"><h3>${b}</h3>${m.filter(x=>x.babak==b).map(x=>`<div class="laga">${tim(x)}</div>`).join('')}</div>`).join('')}</div><h2>Jadwal pertandingan</h2>${m.slice().sort((a,b)=>(a.tanggal+a.jam).localeCompare(b.tanggal+b.jam)).map(x=>`<div class="card baris"><div><b>${e(x.tim_a||'Menunggu')} vs ${e(x.tim_b||'Menunggu')}</b><br><small>${kapan(x)}</small></div><span class="badge">${e(x.skor||x.babak)}</span></div>`).join('')}`};
+  r.innerHTML=`${gs.length?`<h2>Bagan grup</h2><div class="grid">${gs.map(daftarTim).join('')}</div>`:''}<h2>Babak gugur</h2><div class="bagan">${O.babak.slice(1).filter(b=>m.some(x=>x.babak==b)).map(b=>`<div class="babak"><h3>${b}</h3>${m.filter(x=>x.babak==b).map(x=>`<div class="laga">${tim(x)}</div>`).join('')}</div>`).join('')}</div>`};
  q.onchange=tampil;tampil();return}
 if(h=='cek'){const d=await get('peserta');app.innerHTML=`<h1 class="tengah">Cek pendaftaran</h1><input id="q" placeholder="Cari nama sekolah"><div>${d.map(x=>`<div class="card baris" data-s="${e(String(x.nama).toLowerCase())}"><b>${e(x.nama)}</b><span class="badge">${e(x.status_daftar)}</span>${x.catatan&&!['Diterima','Menunggu verifikasi'].includes(x.status_daftar)?`<p class="kurang"><b>Kekurangan berkas:</b><br>${e(x.catatan)}</p>`:''}</div>`).join('')||'<p>Belum ada data.</p>'}</div>`;
  q.oninput=()=>app.querySelectorAll('[data-s]').forEach(x=>x.hidden=!x.dataset.s.includes(q.value.toLowerCase()));return}
@@ -176,20 +213,24 @@ if(h=='osis'||h=='inti'||h.startsWith('sie-')){const p=await get('pengurus'),G=u
  const nama=new Map();[...G.map(g=>g.nama),...biasa.map(x=>x.sie||'Seksi bidang')].filter(v=>!['inti','pengurus inti'].includes(kunci(v))).forEach(v=>{if(!nama.has(kunci(v)))nama.set(kunci(v),v)});
  const info=v=>G.find(g=>kunci(g.nama)==kunci(v))||{},isi=v=>v=='Seksi bidang'?biasa.filter(x=>!x.sie):anggota(v);
  const gi=G.find(g=>['inti','pengurus inti'].includes(kunci(g.nama)))||{},foto=(u,v)=>url(u)?`<img src="${e(url(u))}" alt="Foto bersama ${e(v)}">`:'<div class="nofoto">Foto bersama belum diunggah</div>';
- if(h=='inti'){app.innerHTML=`<a class="btn" href="#osis">Kembali ke struktur</a><h1 class="tengah">Pengurus Inti</h1>${url(gi.foto)?`<img class="bersama" src="${e(url(gi.foto))}" alt="Foto bersama Pengurus Inti">`:''}<p class="tengah">${e(gi.deskripsi)}</p>${[1,2,3].map(n=>top(inti.filter(x=>x.urutan==n))).join('')||''}${inti.length?'':'<p class="tengah">Belum ada anggota.</p>'}`;scrollTo(0,0);return}
+ const K=(await db.from('proker').select('*').order('id')).data||[];
+ const adaSie=v=>[...nama.keys()].includes(kunci(v)),punya=v=>K.filter(x=>kunci(x.sie)==kunci(v)),lepas=K.filter(x=>!adaSie(x.sie));
+ const poin=(a,rinci)=>a.length?`<ul class="poin">${a.map(x=>`<li><b>${e(x.nama)}</b>${x.status=='Selesai'&&x.jadwal?`<br><small class="terlaksana">Terlaksana ${new Date(x.jadwal+'T00:00').toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'})}</small>`:''}${rinci?`${x.deskripsi?'<br>'+e(x.deskripsi):''}<br><small>${e(x.status)}</small>`:''}</li>`).join('')}</ul>`:'';
+ const blok=(a,judul='Program kerja')=>a.length?`<h2 class="tengah">${judul}</h2><div class="card daftar">${poin(a,true)}</div>`:'';
+ if(h=='inti'){app.innerHTML=`<a class="btn" href="#osis">Kembali ke struktur</a><h1 class="tengah">Pengurus Inti</h1>${url(gi.foto)?`<img class="bersama" src="${e(url(gi.foto))}" alt="Foto bersama Pengurus Inti">`:''}<p class="tengah">${e(gi.deskripsi)}</p>${[1,2,3].map(n=>top(inti.filter(x=>x.urutan==n))).join('')||''}${inti.length?'':'<p class="tengah">Belum ada anggota.</p>'}${blok(K.filter(x=>['inti','pengurus inti'].includes(kunci(x.sie))))}`;scrollTo(0,0);return}
  if(h!='osis'){const v=nama.get(decodeURIComponent(h.slice(4)));if(!v)return app.textContent='Sie tidak ditemukan.';
   const g=info(v),a=isi(v),koor=a.filter(x=>/koordinator|ketua/i.test(x.jabatan)),lain=a.filter(x=>!koor.includes(x));
-  app.innerHTML=`<a class="btn" href="#osis">Kembali ke struktur</a><h1 class="tengah">${e(v)}</h1>${url(g.foto)?`<img class="bersama" src="${e(url(g.foto))}" alt="Foto bersama ${e(v)}">`:''}<p class="tengah">${e(g.deskripsi)}</p>${koor.length?`<h2 class="tengah">Koordinator</h2>${top(koor)}`:''}<h2 class="tengah">Anggota</h2>${lain.length?top(lain):'<p class="tengah">Belum ada anggota.</p>'}`;scrollTo(0,0);return}
- const kartu=(href,v,n,g,c='')=>`<article class="card regu ${c}">${foto(g.foto,v)}<h3>${e(v)}</h3><p>${n} pengurus</p><a class="btn" href="${href}">Lihat anggota</a></article>`;
- app.innerHTML=`<h1 class="tengah">Struktur OSIS</h1><div class="pusat">${kartu('#inti','Pengurus Inti',inti.length,gi)}</div>${nama.size?'<h2 class="tengah">Seksi bidang</h2>':''}<div class="grid">${[...nama].map(([k,v])=>kartu('#sie-'+encodeURIComponent(k),v,isi(v).length,info(v))).join('')}</div>`;return}
-if(h=='profil'){const k=await get('proker');
+  app.innerHTML=`<a class="btn" href="#osis">Kembali ke struktur</a><h1 class="tengah">${e(v)}</h1>${url(g.foto)?`<img class="bersama" src="${e(url(g.foto))}" alt="Foto bersama ${e(v)}">`:''}<p class="tengah">${e(g.deskripsi)}</p>${koor.length?`<h2 class="tengah">Koordinator</h2>${top(koor)}`:''}<h2 class="tengah">Anggota</h2>${lain.length?top(lain):'<p class="tengah">Belum ada anggota.</p>'}${blok(punya(v))}`;scrollTo(0,0);return}
+ const kartu=(href,v,n,g,c='')=>`<article class="card regu ${c}">${foto(g.foto,v)}<h3>${e(v)}</h3><p>${n} pengurus</p>${poin(punya(v))}<a class="btn" href="${href}">Lihat anggota</a></article>`;
+ app.innerHTML=`<h1 class="tengah">Struktur OSIS</h1><div class="pusat">${kartu('#inti','Pengurus Inti',inti.length,gi)}</div>${nama.size?'<h2 class="tengah">Seksi bidang</h2>':''}<div class="grid">${[...nama].map(([k,v])=>kartu('#sie-'+encodeURIComponent(k),v,isi(v).length,info(v))).join('')}</div>${blok(lepas,'Program kerja OSIS')}`;return}
+if(h=='profil'){
  const ada=x=>TX[x][1];
  const kartu=x=>ada(x)?`<div class="card"><h3>${TX[x][0]}</h3><p style="white-space:pre-line">${t(x)}</p></div>`:'';
  app.innerHTML=`<header class="crest">${url(TX.logo[1])?`<img class="logo" src="${e(url(TX.logo[1]))}" alt="Logo OSIS">`:''}<h1>Profil OSIS</h1><p>${[t('sekolah'),t('periode')].filter(Boolean).join('<br>')}</p></header>`+
  (ada('visi')?`<section class="visi"><h2>Visi</h2><p>${t('visi')}</p></section>`:'')+
  (ada('misi')?`<h2 class="tengah">Misi</h2><ol class="misi">${TX.misi[1].split('\n').filter(x=>x.trim()).map(x=>`<li>${e(x.replace(/^\s*(\d+[.)]|[-•])\s*/,''))}</li>`).join('')}</ol>`:'')+
  `<div class="grid">${['sejarah','tujuan','filosofi','kontak'].map(kartu).join('')}</div>`+
- [...new Set(k.map(x=>x.sie))].map(v=>`<h2 class="tengah">Program kerja ${e(v||'umum')}</h2><div class="grid">${k.filter(x=>x.sie==v).map(x=>`<div class="card">${img(x.foto)}<span class="badge">${e(x.status)}</span><h3>${e(x.nama)}</h3><p>${e(x.deskripsi)}</p><small>Penanggung jawab: ${e(x.penanggung_jawab||'-')}<br>Jadwal: ${e(x.jadwal||'menyusul')}</small></div>`).join('')}</div>`).join('');return}
+ '';return}
 const[L,N]=await Promise.all([get('lomba'),get('pengumuman')]);
 if(h[0]=='l'&&+h.slice(1)){const l=L.find(x=>x.id==h.slice(1));if(!l)return app.textContent='Lomba tidak ditemukan.';
  const form=l.daftar_internal=='ya'&&!url(l.link_daftar)&&open(l);
@@ -212,11 +253,14 @@ if(h=='lomba'){const chips=['semua','dibuka',...new Set(L.map(l=>l.kategori).fil
 location.hash='osis';
 }catch(x){app.textContent='Gagal memuat: '+x.message}}
 
+const bacaLaga=v=>{const m=/^(?:(\d{1,2})[.:](\d{2})\s*[,-]?\s*)?(.+?)\s+vs\.?\s+(.+)$/i.exec(v);return m&&{jam:m[1]?m[1].padStart(2,'0')+'.'+m[2]:null,tim_a:m[3].trim(),tim_b:m[4].trim()}};
+const beri=(n,k)=>n&&k?n.replace(/[\s,]*\((PA|PI)\)\s*$/i,'')+' ('+k+')':n;
+const pilihKat=`<label>Kategori<select name="kategori"><option value="">Sesuai tulisan nama</option><option value="PA">PA (putra)</option><option value="PI">PI (putri)</option></select></label>`;
 let tab='pengurus';
 async function admin(edit){const{data:{session}}=await db.auth.getSession();
 if(!session){app.innerHTML='<h2>Login Admin</h2><form id="f"><input name="nama" required placeholder="Nama" autocomplete="username"><input name="password" type="password" required placeholder="Kata sandi"><button class="btn">Masuk</button></form>';
  f.onsubmit=async v=>{v.preventDefault();const{error}=await db.auth.signInWithPassword({email:f.elements.nama.value.trim().toLowerCase()+'@osis.example.com',password:f.elements.password.value});error?alert(error.message):admin()};return}
-const bar=[...Object.keys(F),'pendaftaran','ketentuan','teks'].map(n=>`<button class="btn ${n==tab?'or':''}" data-t="${n}">${({teks:'Tulisan website',grup:'Bagan grup',pertandingan:'Jadwal'})[n]||n}</button>`).join('')+'<button class="btn" id="out">Keluar</button>';
+const bar=['pengurus','proker','sie','teks','pengumuman','pertandingan','grup','peserta','lomba','pendaftaran','ketentuan'].map(n=>`<button class="btn ${n==tab?'or':''}" data-t="${n}">${({teks:'Tulisan website',grup:'Bagan grup',pertandingan:'Jadwal'})[n]||n}</button>`).join('')+'<button class="btn" id="out">Keluar</button>';
 const tampil=isi=>app.innerHTML=`<div class="adm"><aside>${bar}</aside><section><h2>Admin</h2>${isi}</section></div>`;
 const nav=()=>{app.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;admin()});out.onclick=async()=>{await db.auth.signOut();admin()}};
 if(tab=='teks'){await loadTx();tampil(`<form id="f" class="card"><h3>Tulisan website</h3>${Object.entries(TX).map(([k,[l,v]])=>k=='logo'?`${url(v)?`<img class="logo" src="${e(url(v))}" alt="Logo saat ini">`:''}<label>Ganti logo OSIS<input type="file" name="logo" accept="image/*"></label>`:`<label>${l}<textarea name="${k}" rows="${['sejarah','misi','tujuan','filosofi','kontak'].includes(k)?5:2}">${e(v)}</textarea></label>`).join('')}<button class="btn">Simpan tulisan</button></form>`);nav();
@@ -247,16 +291,32 @@ const{data,error}=await db.from('peserta').update(u).eq('id',id).select();if(ber
  b.querySelector('[data-x]').onclick=async()=>{if(!confirm('Hapus peserta ini?'))return;const{error}=await db.from('peserta').delete().eq('id',id);error?alert('Gagal: '+error.message):admin()}});return}
 const rows=await get(tab),reg=tab=='pendaftaran';if(tab=='sie')urutSie(rows);
 let daftarSie=[];if(tab=='pengurus'||tab=='proker'){daftarSie=urutSie(await get('sie')).map(x=>x.nama).filter(v=>v&&!/^(pengurus )?inti$/i.test(v.trim()));if(edit?.sie&&!daftarSie.includes(edit.sie))daftarSie.push(edit.sie)}
-tampil(
-(reg?'':`<form id="f" class="card"><h3>${edit?'Edit':'Tambah'} ${tab}</h3>${F[tab].map(n=>`<label>${tab=='peserta'?(n=='nama'?'Nama sekolah':'Status'):n}${n=='urutan'?(tab=='sie'?' (1 tampil paling awal)':' (1 Ketua, 2 Wakil, 3 Sekretaris/Bendahara, 4+ Sie)'):''}${O[n]?`<select name="${n}">${O[n].map(o=>`<option ${edit?.[n]==o?'selected':''}>${o}</option>`).join('')}</select>`:n=='sie'&&daftarSie.length?`<select name="sie"><option value="">${tab=='pengurus'?'Tanpa sie (pengurus inti)':'Umum'}</option>${daftarSie.map(v=>`<option ${edit?.sie==v?'selected':''}>${e(v)}</option>`).join('')}</select>`:n=='tim'?`<textarea name="tim" rows="5" placeholder="Satu tim per baris">${e(edit?.tim)}</textarea>`:n=='foto'||n=='poster'?`<input type="file" accept="image/*" name="${n}">`:`<input name="${n}" type="${['jadwal','tanggal','batas'].includes(n)?'date':n=='urutan'?'number':'text'}" value="${e(edit?.[n])}" ${n=='nama'||n=='judul'||n=='cabang'||n=='jabatan'?'required':''}>`}</label>`).join('')}<button class="btn">Simpan</button></form>`)+
-`<div class="grid">${rows.map(x=>`<div class="card"><b>${tab=='sie'&&x.urutan!=null?e(x.urutan)+'. ':''}${e(x.nama||x.judul||x.cabang)}</b><br>${x.tim!==undefined&&!reg?e(x.cabang)+'<p style="white-space:pre-line">'+e(x.tim)+'</p>':''}${x.babak?e(x.babak)+': '+e(x.tim_a)+' vs '+e(x.tim_b)+'<br>':''}${x.status_daftar?e(x.status_daftar)+'<br>':''}${reg?`${e(x.nomor)}<br>${e(x.kelas)}, ${e(x.sekolah)}<br>${e(x.wa)}<br>${e(x.tim)}<select data-s="${x.id}">${['Menunggu verifikasi','Diterima','Ditolak','Perlu perbaikan data'].map(o=>`<option ${x.status==o?'selected':''}>${o}</option>`).join('')}</select>`:`<button class="btn" data-e="${x.id}">Edit</button>`}<button class="btn" data-d="${x.id}">Hapus</button></div>`).join('')}</div>`);
+const cepat=tab!='pengurus'&&tab!='proker'?'':`<form id="cepat" class="card"><h3>Tambah cepat ${tab}</h3><textarea name="daftar" rows="5" required placeholder="${tab=='pengurus'?'Nama pengurus':'Nama program kerja'}, satu per baris"></textarea>${tab=='pengurus'?`<label>Jabatan<select name="jabatan">${['Anggota','Koordinator','Ketua OSIS','Wakil Ketua OSIS','Sekretaris','Wakil Sekretaris','Bendahara','Wakil Bendahara'].map(o=>`<option>${o}</option>`).join('')}</select></label>`:''}<label>Sie<select name="sie"><option value="">${tab=='pengurus'?'Tanpa sie (pengurus inti)':'Umum'}</option>${daftarSie.map(v=>`<option>${e(v)}</option>`).join('')}</select></label><button class="btn or">Tambahkan semua</button></form>`;
+const grup=kartu=>{const kisi=a=>`<div class="grid">${a.map(kartu).join('')}</div>`;
+if(tab=='pertandingan'){const H=perHari(rows),buka=Math.max(0,H.findIndex(([t])=>t>=today()));return H.map(([t,a],i)=>`<details class="card hr" ${i==buka?'open':''}><summary>${hari(t)} (${a.length} pertandingan)</summary>${a.map((x,n)=>`<div class="baris-j"><span>${n+1}. <b>${e(x.jam||'--.--')}</b></span><div>${e(x.tim_a||'Menunggu')} vs ${e(x.tim_b||'Menunggu')}<br><small>${[x.babak,x.tempat,x.skor_ht&&'HT '+x.skor_ht,x.skor&&'FT '+x.skor].filter(Boolean).map(e).join(', ')}</small></div><button class="btn" data-e="${x.id}">Edit</button><button class="btn" data-d="${x.id}">Hapus</button></div>`).join('')}</details>`).join('')||'<p>Belum ada jadwal.</p>'}
+if(tab!='proker'&&tab!='pengurus')return kisi(rows);
+const inti=x=>tab=='pengurus'&&[1,2,3].includes(+x.urutan),k=v=>String(v||'').trim().toLowerCase(),nama=new Map();[...daftarSie,...rows.map(x=>x.sie)].forEach(v=>{if(v&&!nama.has(k(v)))nama.set(k(v),v)});
+const blok=(v,a)=>`<h3>${e(v)} (${a.length})</h3>${a.length?kisi(a):'<p>Belum ada data.</p>'}`;
+return (tab=='pengurus'?blok('Pengurus Inti',rows.filter(inti)):'')+[...nama].map(([key,v])=>blok(v,rows.filter(x=>!inti(x)&&k(x.sie)==key))).join('')+blok(tab=='pengurus'?'Tanpa Sie':'Umum',rows.filter(x=>!inti(x)&&!k(x.sie)))};
+const banyak=tab!='pertandingan'||edit?'':`<form id="banyak" class="card"><h3>Tambah cepat jadwal</h3><label>Babak<select name="babak">${O.babak.map(o=>`<option>${o}</option>`).join('')}</select></label>${pilihKat}<label>Tanggal<input type="date" name="tanggal" required></label><label>Tempat<input name="tempat"></label><label>Pertandingan, satu per baris<textarea name="daftar" rows="5" required placeholder="08.00 XI IPA 1 vs XI IPS 1&#10;09.00 XI IPA 2 vs XI IPS 2"></textarea></label><button class="btn or">Tambahkan semua</button></form>`;
+tampil(cepat+banyak+
+(reg?'':`<form id="f" class="card"><h3>${edit?'Edit':'Tambah'} ${tab}</h3>${F[tab].map(n=>`<label>${tab=='peserta'?(n=='nama'?'Nama sekolah':'Status'):tab=='proker'&&n=='jadwal'?'Tanggal terlaksana':n=='skor_ht'?'Skor half time (HT), contoh 1-0':tab=='pertandingan'&&n=='skor'?'Skor full time (FT), contoh 3-1':n}${n=='urutan'?(tab=='sie'?' (1 tampil paling awal)':' (1 Ketua, 2 Wakil, 3 Sekretaris/Bendahara, 4+ Sie)'):''}${O[n]?`<select name="${n}">${O[n].map(o=>`<option ${edit?.[n]==o?'selected':''}>${o}</option>`).join('')}</select>`:n=='sie'&&daftarSie.length?`<select name="sie"><option value="">${tab=='pengurus'?'Tanpa sie (pengurus inti)':'Umum'}</option>${daftarSie.map(v=>`<option ${edit?.sie==v?'selected':''}>${e(v)}</option>`).join('')}</select>`:n=='tim'?`<textarea name="tim" rows="5" placeholder="Satu tim per baris">${e(edit?.tim)}</textarea>`:n=='foto'||n=='poster'?`<input type="file" accept="image/*" name="${n}">`:`<input name="${n}" type="${['jadwal','tanggal','batas'].includes(n)?'date':n=='urutan'?'number':'text'}" value="${e(edit?.[n])}" ${n=='nama'||n=='judul'||n=='cabang'||n=='jabatan'?'required':''}>`}</label>`).join('')}${tab=='pertandingan'||tab=='grup'?pilihKat:''}<button class="btn">Simpan</button></form>`)+
+grup(x=>`<div class="card"><b>${tab=='sie'&&x.urutan!=null?e(x.urutan)+'. ':''}${e(x.nama||x.judul||x.cabang)}</b><br>${x.tim!==undefined&&!reg?e(x.cabang)+'<p style="white-space:pre-line">'+e(x.tim)+'</p>':''}${x.babak?e(x.babak)+': '+e(x.tim_a)+' vs '+e(x.tim_b)+'<br>':''}${x.status_daftar?e(x.status_daftar)+'<br>':''}${reg?`${e(x.nomor)}<br>${e(x.kelas)}, ${e(x.sekolah)}<br>${e(x.wa)}<br>${e(x.tim)}<select data-s="${x.id}">${['Menunggu verifikasi','Diterima','Ditolak','Perlu perbaikan data'].map(o=>`<option ${x.status==o?'selected':''}>${o}</option>`).join('')}</select>`:`<button class="btn" data-e="${x.id}">Edit</button>`}<button class="btn" data-d="${x.id}">Hapus</button></div>`));
 const done=({error})=>{alert(error?'Gagal: '+error.message:'Berhasil disimpan');admin()};
 nav();
+if(cepat){const c=app.querySelector('#cepat');c.onsubmit=async v=>{v.preventDefault();const d=new FormData(c),list=d.get('daftar').split('\n').map(x=>x.trim()).filter(Boolean);if(!list.length)return;const tombol=c.querySelector('button');tombol.disabled=true;
+const sie=d.get('sie')||null,j=d.get('jabatan'),urutan=j=='Ketua OSIS'?1:j=='Wakil Ketua OSIS'?2:/Sekretaris|Bendahara/.test(j)?3:4;
+const{error}=await db.from(tab).insert(list.map(nama=>tab=='pengurus'?{nama,jabatan:j,sie,urutan}:{nama,sie}));if(error){tombol.disabled=false;return alert('Gagal: '+error.message)}alert(list.length+' data ditambahkan');admin()}}
+if(banyak){const b=app.querySelector('#banyak');b.onsubmit=async v=>{v.preventDefault();const d=new FormData(b),k=d.get('kategori'),list=[];
+for(const baris of d.get('daftar').split('\n').map(x=>x.trim()).filter(Boolean)){const m=bacaLaga(baris);if(!m)return alert('Format belum benar: '+baris+'\nContoh: 08.00 XI IPA 1 vs XI IPS 1');list.push({cabang:'',babak:d.get('babak'),tanggal:d.get('tanggal'),tempat:d.get('tempat').trim()||null,jam:m.jam,tim_a:beri(m.tim_a,k),tim_b:beri(m.tim_b,k)})}
+if(!list.length)return;const tombol=b.querySelector('button');tombol.disabled=true;const{error}=await db.from('pertandingan').insert(list);if(error){tombol.disabled=false;return alert('Gagal: '+error.message)}alert(list.length+' pertandingan ditambahkan');admin()}}
 app.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{admin(rows.find(x=>x.id==b.dataset.e));scrollTo(0,0)});
 app.querySelectorAll('[data-d]').forEach(b=>b.onclick=async()=>{if(confirm('Hapus data ini?'))done(await db.from(tab).delete().eq('id',b.dataset.d))});
 app.querySelectorAll('select[data-s]').forEach(s=>s.onchange=async()=>done(await db.from(tab).update({status:s.value}).eq('id',s.dataset.s)));
 if(!reg)f.onsubmit=async v=>{v.preventDefault();const o={};
  for(const[k,val] of new FormData(f)){if(val instanceof File){if(!val.size)continue;const path=crypto.randomUUID()+'.'+val.name.split('.').pop();const{error}=await db.storage.from('foto').upload(path,val);if(error)return alert(error.message);o[k]=db.storage.from('foto').getPublicUrl(path).data.publicUrl}else o[k]=val===''?null:val}
+ if(tab=='pertandingan'){const k=o.kategori;delete o.kategori;o.cabang=edit?.cabang||'';o.tim_a=beri(o.tim_a,k);o.tim_b=beri(o.tim_b,k)}
+ if(tab=='grup'){const k=o.kategori;delete o.kategori;if(o.tim)o.tim=o.tim.split('\n').map(x=>beri(x.trim(),k)).filter(Boolean).join('\n')}
  done(await(edit?db.from(tab).update(o).eq('id',edit.id):db.from(tab).insert(o)))};
 }
 // Di form admin, Enter pindah ke kotak berikutnya, tidak langsung menyimpan
